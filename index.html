@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Powering a Cleaner Assam</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Public+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header class="nav-wrap">
+        <nav class="nav container">
+            <div class="brand">
+                <div class="logo">⚡</div>
+                <div class="title">Assam EV Initiative</div>
+            </div>
+            <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <ul class="menu" id="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#subsidies">Subsidies</a></li>
+                <li><a href="#charging">Charging</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+            </ul>
+            <button id="register-btn" class="cta">Register EV</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="overlay"></div>
+            <div class="hero-content container">
+                <h1>Powering a Cleaner Assam</h1>
+                <p class="subtitle">Join the green revolution. Get up to ₹1.5 Lakh in subsidies and zero road tax on your next electric vehicle.</p>
+                <div class="hero-ctas">
+                    <a href="#subsidies" class="btn primary">Explore Subsidies</a>
+                    <a href="#charging" class="btn ghost">Locate Charging</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="benefits" class="container benefits">
+            <h2>Benefits</h2>
+            <div class="cards">
+                <article class="card">
+                    <div class="icon">💸</div>
+                    <h3>Save ₹1 Lakh / Year</h3>
+                    <p>Electricity is 80% cheaper than petrol. Reduce your monthly fuel bills significantly from day one..</p>
+                </article>
+                <article class="card">
+                    <div class="icon">🌿</div>
+                    <h3>Zero Emissions</h3>
+                    <p>Combat air pollution in Bhubaneswar and Cuttack. Every EV reduces 2 tons of CO2 annually.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">🔧</div>
+                    <h3>Low Maintenance</h3>
+                    <p>No engine oil, no spark plugs, no complex transmission. Spend more time driving and less time at the workshop..</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="subsidies" class="container incentives">
+            <h2>Incentives</h2>
+            <div class="cards">
+                <article class="incentive">
+                    <h4>Two Wheelers</h4>
+                    <div class="amount">₹5,000 per kWh subsidy</div>
+                    <p>✅ 100% Road Tax Waiver</p>
+                    <p>✅ No Registration Fee</p>
+                    <p>✅ Interest Subsidy</p>
+                    <button class="btn small">Apply Now</button>
+                </article>
+                <article class="incentive popular">
+                    <div class="ribbon">Most Popular</div>
+                    <h4>Four Wheelers</h4>
+                    <div class="amount">₹1.5 Lakh Fixed subsidy amount</div>
+                    <p>✅ 100% Road Tax Waiver</p>
+                    <p>✅ Free Charging in Assam</p> 
+                    <p>✅ Priority Permit</p>
+                    <p>✅ Home Charger Install.</p>
+                    <button class="btn small">Most Popular</button>
+                </article>
+                <article class="incentive">
+                    <h4>Public Transport</h4>
+                    <div class="amount">₹10,000
+                        per kWh subsidy</div>
+                    <p>✅ E-Auto Incentives</p>
+                    <p>✅ Charging Priority</p>
+                    <p>✅ Fleet Conversion Bonus.</p>
+                    <button class="btn small">For Business</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <strong>Government of Assam</strong>
+                <p>Building a sustainable future for 4.5 Crore citizens through clean energy and smart mobility.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 Government of Assam</div>
+    </footer>
+
+    <!-- Modal Register Form -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+            <h3>Register Your EV Interest</h3>
+            <form id="reg-form">
+                <label>Name<span aria-hidden="true">*</span>
+                    <input type="text" name="name" required>
+                </label>
+                <label>Email<span aria-hidden="true">*</span>
+                    <input type="email" name="email" required>
+                </label>
+                <label>Mobile Number<span aria-hidden="true">*</span>
+                    <input type="tel" name="mobile" pattern="[0-9]{10}" required>
+                </label>
+                <label>City
+                    <input type="text" name="city">
+                </label>
+                <button type="submit" class="btn primary">Submit Request</button>
+                <div id="form-msg" class="form-msg" role="status" aria-live="polite"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
